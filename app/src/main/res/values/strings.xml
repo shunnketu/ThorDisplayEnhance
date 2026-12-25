@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Thor 显示增强</string>
+    <string name="acc_service_label">微信读书一键书签</string>
+    <string name="acc_desc">当微信读书在前台时，用 Thor 手柄按键一键添加书签与翻页：点屏幕中央 → 更多 → 添加书签，全程自动。仅在本机使用，不收集任何数据。</string>
+</resources>
