@@ -1,0 +1,4 @@
+// Top-level build file - 兼容 Java 8 环境（AGP 7.4 + Gradle 7.6）
+plugins {
+    id 'com.android.application' version '7.4.2' apply false
+}
