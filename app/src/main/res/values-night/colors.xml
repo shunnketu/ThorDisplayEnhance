@@ -1,0 +1,11 @@
+<resources>
+    <color name="bg_page">#18181B</color>
+    <color name="bg_card">#242429</color>
+    <color name="bg_perm">#33291F</color>
+    <color name="text_primary">#ECE6DB</color>
+    <color name="text_secondary">#A89E8F</color>
+    <color name="text_warn">#F0B27A</color>
+    <color name="accent">#D4A86B</color>
+    <color name="accent_dark">#B8894A</color>
+    <color name="divider">#3A3A40</color>
+</resources>
