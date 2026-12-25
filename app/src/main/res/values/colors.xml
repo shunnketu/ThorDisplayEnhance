@@ -1,0 +1,12 @@
+<resources>
+    <color name="bg_page">#F7F3EC</color>
+    <color name="bg_card">#EFE3CE</color>
+    <color name="bg_perm">#F3E2C8</color>
+    <color name="text_primary">#4A3820</color>
+    <color name="text_secondary">#786A55</color>
+    <color name="text_warn">#8A4B2A</color>
+    <color name="accent">#B8894A</color>
+    <color name="accent_dark">#8C6A3F</color>
+    <color name="divider">#DFD2BC</color>
+    <color name="ic_launcher_bg">#F6EFE0</color>
+</resources>
