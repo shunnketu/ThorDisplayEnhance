@@ -42,6 +42,13 @@ AYN Thor 双屏掌机的显示与阅读增强工具。主要功能：纸质护�
 
 最新版本见 [Releases](../../releases)。
 
+## 构建
+
+- 环境：JDK 17 + Gradle 7.6.4（或 Android Studio 打开项目直接构建）
+- 配置 SDK 路径（Android Studio 会自动生成 `local.properties`，该文件不入库）
+- 执行 `gradle assembleDebug`，产物位于 `app/build/outputs/apk/debug/app-debug.apk`
+- 项目未包含 Gradle Wrapper 可执行文件，需本机安装 Gradle 或使用 Android Studio
+
 ## 注意事项
 
 - 本应用针对 AYN Thor 适配；其他安卓设备亦可使用，但无手柄与副屏相关功能
